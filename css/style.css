@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: arial, sans-serif;
+    background-color: rgb(194, 224, 250);
+}
+
+header{
+    background-color: rgb(46, 97, 151);
+    color: rgb(123, 172, 212);
+    text-align: center;
+    padding: 1em;
+}
+
+.img-perfil{
+    width: 10%;
+    border-radius: 50%;
+
+}
+
+footer{
+    background-color: rgb(46, 97, 151 );
+    color: rgb(123, 172, 212);
+    text-align: center;
+    padding: 1em;
+}
+
+.conteudo{
+    background-color: rgb(240, 240, 240) !important;
+    padding: 2em;
+    margin-top: 1em;
+    border-radius: 30px !important;
+    width: 100%;
+}
+
+a{
+    text-decoration: none !important;
+    color: black;
+}
+
+.principal{
+    text-align: center;
+     margin: 1% auto 15% auto !important;
+    max-width: 800px; /* limite agradável */
+    margin-top: 1% !important;
+    margin-bottom: 15% !important;
+}
+
+.img-icone{
+    max-width: 50px !important;
+    height: auto;
+}
+
+.txt-icone{
+    font-size: 290% !important;
+    text-align: center;
+}
+
+@media (min-width: 200px) and (max-width:768px){
+    .img-icone{
+    width: 200% !important;
+}
+.txt-icone{
+    font-size: 100% !important;
+    text-align: center;
+}
+.conteudo{
+    background-color: rgb(240, 240, 240) !important;
+    padding: 1em;
+    margin-top: 2em;
+    border-radius: 10px !important;
+    width: 100%;
+}
+.principal{
+    text-align: center;
+     margin: 1% auto 15% auto !important;
+    max-width: 800px; /* limite agradável */
+    margin-top: 1% !important;
+    margin-bottom: 50% !important;
+}
+.img-perfil{
+    width: 30% !important;
+    border-radius: 50% !important;
+
+}
+}
